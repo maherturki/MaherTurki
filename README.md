@@ -8,7 +8,7 @@ I enjoy turning complex business problems into practical software solutions — 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maher%20Turki-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maher-turki/)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:maherturki25@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=flat&logo=googlechrome&logoColor=white)](https://maher-turki.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=flat&logo=googlechrome&logoColor=white)](https://maherturki.netlify.app/)
 
 ---
 
