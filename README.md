@@ -1,10 +1,10 @@
 # Hi, I'm Maher Turki 👋
 
-### AI Engineer | Generative AI · Agentic AI · LLM Applications
+### AI Engineer | AI Agents, RAG & Automation
 
-AI Engineer at **MoonSide Consulting & Services**, focused on building enterprise AI applications, intelligent automation solutions, and LLM-powered systems using Python and Microsoft Azure.
+AI Engineer at **MoonSide Consulting & Services**, based in Tunis, Tunisia. I build agentic workflows, RAG systems, and LLM integrations with Python, FastAPI, and Microsoft Azure.
 
-I enjoy turning complex business problems into practical software solutions — from RAG-based developer assistants to AI-powered document processing and workflow automation.
+I work with business stakeholders to turn requirements into practical software, from developer assistants to document processing and workflow automation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maher%20Turki-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maher-turki/)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:maherturki25@gmail.com)
@@ -14,11 +14,11 @@ I enjoy turning complex business problems into practical software solutions — 
 
 ## 🚀 What I Do
 
-- **Generative AI & LLMs:** Building LLM-powered applications, RAG pipelines, semantic search, and prompt-engineered solutions.
-- **Agentic AI:** Developing orchestrated AI workflows using LangGraph and LangChain.
-- **Backend Engineering:** Building APIs and asynchronous processing systems with Python and FastAPI.
-- **Cloud & Automation:** Developing and integrating solutions with Microsoft Azure.
-- **Full-Stack Development:** Contributing to web applications using Next.js and React.
+- **Agentic AI:** Orchestrating multi-step and parallel AI workflows with LangGraph and LangChain.
+- **RAG & LLM applications:** Building semantic search and natural-language querying with embeddings, pgvector, GPT, and Mistral Large.
+- **Backend engineering:** Developing APIs and asynchronous queue workers with Python and FastAPI.
+- **Azure automation:** Connecting business systems with Logic Apps and Microsoft Graph, secured with Key Vault and Managed Identity.
+- **Quality & delivery:** Automating output-accuracy checks, integration tests, and CI/CD.
 
 ## 💼 Professional Experience
 
@@ -26,74 +26,55 @@ I enjoy turning complex business problems into practical software solutions — 
 
 **July 2025 – Present**
 
-I contribute to enterprise AI applications and automation solutions in financial services.
+**AI-Powered Invoice Automation** · *in development*
+- Implemented the LangGraph/LangChain orchestration within a team-designed architecture: an LLM-based coordinator directing parallel invoice-extraction branches.
+- Built a separate, Dockerized asynchronous FastAPI worker that consumes Azure Storage Queue messages, with retry and poison-queue handling.
+- Contributed to the FastAPI backend: PDF extraction with Mistral Large 3 via Azure AI Foundry, direct XML parsing, deterministic mapping to the invoice schema, and PostgreSQL persistence.
+- Built automated accuracy checks against expected values, wrote integration tests, and contributed to GitHub Actions CI/CD.
+- Developed selected Next.js pages and components for invoice upload, management, and approval.
 
-**Selected projects:**
+**Enterprise Workflow Automation** · *in production*
+- Independently delivered an email-to-fax solution using Azure Logic Apps, Microsoft Graph API, and an external fax API, replacing a manual process.
+- Implemented recipient validation, delivery-status polling, success/failure handling, and support for concurrent jobs.
+- Secured authentication and secrets with Azure Key Vault and system-assigned Managed Identity.
 
-**1. Enterprise AI Assistants**
-- Initiated the development of production RAG-based assistants used by approximately **150–200 developers**.
-- Implemented embeddings, semantic search, and GPT-4-powered natural-language querying across source code and technical documentation.
-- Extended source-code indexing to the main repository and supported the ingestion of approximately 100 technical documents per month.
-
-**2. Intelligent Invoice Automation**
-- Implemented a LangGraph/LangChain orchestration layer coordinating parallel invoice-extraction branches.
-- Built an asynchronous FastAPI worker integrated with Azure Storage Queues, including retry and poison-queue handling.
-- Contributed to PDF/XML invoice processing using Python, Azure AI Foundry, Mistral Large 3, and PostgreSQL.
-- Implemented selected Next.js frontend components and contributed integration tests and GitHub Actions CI/CD.
-- Tested the processing workflow against approximately **2,000 invoices** across different formats.
-
-**3. E-Fax Automation**
-- Independently led the main implementation of an Azure-based email-to-fax automation solution, deployed to production in October 2026.
-- Integrated Azure Logic Apps, Microsoft Graph API, and Sipgate Fax API to automate fax submission and delivery tracking.
-- Implemented recipient validation, delivery-status polling, and success/failure handling.
-- Supports approximately **50–100 faxes per day** and five concurrent fax jobs.
+**Enterprise AI Assistants** · *in production*
+- Initiated the development of AI assistants that let developers query internal source code and technical documentation in natural language, and continued contributing as the project grew into a four-person engineering team.
+- Implemented RAG with GPT-4, Python, and FastAPI, including code chunking, PostgreSQL/pgvector embeddings, and semantic search.
+- Extended code indexing, contributed to document ingestion, and built Azure DevOps CI/CD pipelines.
 
 ### AI Engineer Intern — MoonSide Consulting & Services
 
 **February 2025 – June 2025**
 
-**Intelligent Contract Analysis Assistant**
-- Developed an AI assistant for contract analysis, key information extraction, and structured summary generation.
-- Worked with Python, FastAPI, GPT-4, Azure AI Document Intelligence, and prompt engineering.
+**Intelligent Contract Analysis Assistant** · *final-year engineering project*
+- Developed an AI assistant for contract analysis, key-information extraction, and structured summaries using Python, FastAPI, GPT-4, and Azure AI Document Intelligence.
 
 ## 🛠️ Technical Skills
 
 | Category | Technologies |
 |---|---|
-| **Programming** | Python, Java, C#, SQL |
-| **AI & Generative AI** | LLMs, RAG, Embeddings, Semantic Search, Prompt Engineering |
-| **Agentic AI** | LangGraph, LangChain, Parallel AI Workflows |
-| **Backend** | FastAPI, REST APIs, Microsoft Graph API |
-| **Frontend** | Next.js, React.js |
-| **Databases** | PostgreSQL, MySQL, SQLite |
-| **Microsoft Azure** | Azure AI Foundry, Azure AI Document Intelligence, App Service, Logic Apps, Blob Storage, Event Grid, Storage Queues, Key Vault |
-| **Testing & CI/CD** | Integration Testing, GitHub Actions |
-| **Version Control** | Git, Bitbucket, GitHub Enterprise |
+| **Generative & Agentic AI** | LangGraph, LangChain, RAG, LLMs (GPT, Mistral Large), Embeddings, Semantic Search, pgvector, Prompt Engineering, Automated Output Accuracy Checks |
+| **Backend & Data** | Python, FastAPI, REST APIs, Async Queue Processing, PostgreSQL, Microsoft Graph API |
+| **Frontend** | TypeScript, React, Next.js |
+| **Microsoft Azure** | AI Foundry, AI Document Intelligence, Logic Apps, Storage Queues, Blob Storage, Event Grid |
+| **Security & DevOps** | Key Vault, Managed Identity, RBAC, Docker, Azure DevOps, GitHub Actions, CI/CD |
+| **Testing & Version Control** | Integration Testing, Git, GitHub Enterprise, Bitbucket |
 
 ## 🎓 Education
 
-- **Engineering Degree in Computer Science — Software Engineering**  
-  Higher Institute of Multimedia Arts of Manouba (ISAMM) · 2025
+- **Engineering Degree in Computer Science — Software Engineering** (Bac+6, Master's level)  
+  Higher Institute of Multimedia Arts of Manouba (ISAMM), Tunisia · 2025
 
 - **National Bachelor's Degree in Computer Science — Information Technology**  
-  Higher Institute of Technological Studies of Kelibia (ISET Kelibia) · 2022
+  Higher Institute of Technological Studies of Kelibia (ISET Kelibia), Tunisia · 2022
 
 ## 📜 Certifications
 
-- IBM AI Fundamentals
-- IBM Cloud Fundamentals
-- IBM Machine Learning Specialist Associate
-- Oracle OCI AI Foundations
-- DeepLearning.AI — Supervised Machine Learning
-- DeepLearning.AI — Advanced Learning Algorithms
-- DataCamp — Introduction to Python
+- **IBM:** AI Fundamentals · Cloud Fundamentals · Machine Learning Specialist Associate
+- **DeepLearning.AI:** Machine Learning Specialization
+- **Oracle:** Oracle Cloud Infrastructure Certified AI Foundations Associate
 
 ## 🌍 Languages
 
-- Arabic — Native
-- French — Fluent
-- English — Fluent
-
----
-
-*Interested in Generative AI, Agentic Systems, intelligent automation, and building software that solves real-world problems.*
+Arabic (native) · English (fluent, professional working language) · French (fluent)
