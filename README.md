@@ -22,7 +22,7 @@ I work with business stakeholders to turn requirements into practical software, 
 
 ## 💼 Professional Experience
 
-### AI Engineer — MoonSide Consulting & Services
+### AI Engineer
 
 **July 2025 – Present**
 
@@ -43,7 +43,7 @@ I work with business stakeholders to turn requirements into practical software, 
 - Implemented RAG with GPT-4, Python, and FastAPI, including code chunking, PostgreSQL/pgvector embeddings, and semantic search.
 - Extended code indexing, contributed to document ingestion, and built Azure DevOps CI/CD pipelines.
 
-### AI Engineer Intern — MoonSide Consulting & Services
+### AI Engineer Intern
 
 **February 2025 – June 2025**
 
