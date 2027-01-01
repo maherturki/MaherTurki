@@ -2,7 +2,7 @@
 
 ### AI Engineer | AI Agents, RAG & Automation
 
-AI Engineer at **MoonSide Consulting & Services**, based in Tunis, Tunisia. I build agentic workflows, RAG systems, and LLM integrations with Python, FastAPI, and Microsoft Azure.
+AI Engineer based in Tunis, Tunisia. I build agentic workflows, RAG systems, and LLM integrations with Python, FastAPI, and Microsoft Azure.
 
 I work with business stakeholders to turn requirements into practical software, from developer assistants to document processing and workflow automation.
 
